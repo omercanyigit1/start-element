@@ -1,11 +1,14 @@
 <!doctype html>
 
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <title>Lit Starter Kit</title>
+    <script>/* persist theme early to avoid FOUC */(function(){try{var m=localStorage.getItem('theme'); if(m==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();</script>
+  <link rel="stylesheet" href="./theme.css" />
   </head>
   <body>
-    <a href="/dev/index.html">Component Demo</a>
+    <app-shell></app-shell>
+    <script type="module" src="./app-shell.js"></script>
   </body>
 </html>
